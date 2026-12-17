@@ -1,5 +1,6 @@
 pipeline
 {
+   agent any
    environment{
     IMAGE_NAME='gokulnath8877/pipeline-17'
     DOCKERHUB=credentials('dockerhub-creds')
